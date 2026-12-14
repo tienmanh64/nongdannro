@@ -1,0 +1,268 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Tahoma, Arial, sans-serif;
+}
+
+body {
+  background-color: #e69d35;
+  background-image: linear-gradient(180deg, #f3b54a 0%, #d48224 100%);
+  color: #331a00;
+  min-height: 100vh;
+  padding: 10px;
+}
+
+.container {
+  max-width: 760px;
+  margin: 0 auto;
+  background: #fff5e4;
+  border: 3px solid #7c3f00;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* HEADER */
+.header {
+  background: #ff8c00;
+  background-image: linear-gradient(180deg, #ffaa2b 0%, #e06d00 100%);
+  padding: 15px;
+  text-align: center;
+  border-bottom: 3px solid #7c3f00;
+}
+
+.logo-area h1 {
+  color: #fff;
+  font-size: 26px;
+  text-shadow: 2px 2px 0 #7c3f00, -1px -1px 0 #7c3f00;
+  letter-spacing: 1px;
+}
+
+.logo-area p {
+  color: #fff3d6;
+  font-size: 13px;
+  font-weight: bold;
+  margin-top: 4px;
+}
+
+.nav-bar {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.nav-btn {
+  background: #ffd27d;
+  border: 2px solid #7c3f00;
+  color: #522900;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.nav-btn.active, .nav-btn:hover {
+  background: #7c3f00;
+  color: #fff;
+}
+
+/* DOWNLOAD STRIP */
+.download-strip {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px;
+  background: #ffe4b5;
+  border-bottom: 2px solid #d49b54;
+  flex-wrap: wrap;
+}
+
+.dl-btn {
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+  font-size: 13px;
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: 2px solid #331a00;
+}
+
+.dl-btn.android { background: #2e8b57; }
+.dl-btn.pc { background: #1e6bb8; }
+.dl-btn.ios { background: #444444; }
+
+/* MAIN CONTENT */
+.main-box {
+  padding: 16px;
+}
+
+.box-title {
+  background: #b85d00;
+  color: #fff;
+  font-weight: bold;
+  font-size: 14px;
+  padding: 7px 12px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+.news-item {
+  background: #fff;
+  border: 1px solid #d49b54;
+  border-radius: 6px;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+}
+
+.news-item h3 {
+  font-size: 14px;
+  color: #b83b00;
+  margin-bottom: 4px;
+}
+
+.badge-hot {
+  background: #d92626;
+  color: #fff;
+  font-size: 10px;
+  padding: 2px 5px;
+  border-radius: 3px;
+  margin-right: 5px;
+}
+
+.news-item p {
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.giftcode-box {
+  background: #fff;
+  border: 1px dashed #b85d00;
+  padding: 10px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.giftcode-box code {
+  background: #ffe4b5;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-weight: bold;
+  color: #b83b00;
+}
+
+/* TABLE */
+.nro-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  font-size: 13px;
+}
+
+.nro-table th, .nro-table td {
+  border: 1px solid #d49b54;
+  padding: 8px 10px;
+  text-align: left;
+}
+
+.nro-table th {
+  background: #ffe4b5;
+}
+
+.btn-small {
+  background: #2e8b57;
+  color: #fff;
+  text-decoration: none;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-weight: bold;
+  font-size: 12px;
+}
+
+/* AUTH FORMS */
+.auth-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+@media (max-width: 600px) {
+  .auth-wrapper {
+    grid-template-columns: 1fr;
+  }
+}
+
+.auth-card {
+  background: #fff;
+  border: 1px solid #d49b54;
+  border-radius: 6px;
+  padding: 12px;
+}
+
+.auth-card label {
+  display: block;
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 4px;
+  margin-top: 8px;
+}
+
+.auth-card input, .inline-form input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #b85d00;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+.btn-primary, .btn-success, .btn-danger {
+  width: 100%;
+  padding: 9px;
+  margin-top: 12px;
+  border: none;
+  border-radius: 5px;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-primary { background: #d46b00; }
+.btn-success { background: #2e8b57; }
+.btn-danger { background: #c9302c; width: auto; padding: 8px 16px; }
+
+.inline-form {
+  display: flex;
+  gap: 8px;
+  max-width: 350px;
+}
+
+.inline-form button {
+  margin-top: 0;
+  width: auto;
+  white-space: nowrap;
+}
+
+.status-msg {
+  margin-top: 10px;
+  font-size: 13px;
+  font-weight: bold;
+  color: #b83b00;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* FOOTER */
+.footer {
+  background: #7c3f00;
+  color: #ffe4b5;
+  text-align: center;
+  padding: 12px;
+  font-size: 12px;
+  line-height: 1.5;
+}
